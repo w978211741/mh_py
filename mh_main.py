@@ -40,7 +40,7 @@ def test():
 
     processes = []
     
-    test = False
+    test = True
     if test:
         index = 4
         processes.append(multiprocessing.Process(target=run_main, args=(index, hwnds[index - 1])))
